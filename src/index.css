@@ -1,0 +1,83 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding: 2rem;
+  font-family: system-ui, sans-serif;
+}
+
+/* Two-column layout */
+main {
+  background-color: aliceblue;
+  display: grid;
+  gap: 1rem;
+}
+
+@media (width >= 500px) {
+  main {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Episode List */
+.episodeList ul {
+  display: grid;
+  gap: 1rem;
+  list-style-type: none;
+  padding: 0.25rem;
+}
+
+.episodeList li {
+  padding: 1rem;
+  border: 1px solid #426b98;
+  border-radius: 6px;
+}
+
+.episodeList li button {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  text-align: left;
+  width: 100%;
+  cursor: pointer;
+}
+
+.episodeList li:hover {
+  background-color: #f0f4fa;
+  font-style: italic;
+}
+
+/* Episode Details */
+.Episode-Details {
+  padding: 1rem;
+  border: 1px solid #426b98;
+  border-radius: 6px;
+}
+
+.Episode-Details h2 {
+  margin-bottom: 0.5rem;
+}
+
+.Episode-Details p {
+  line-height: 1.4;
+}
+.watchBtn {
+  margin-top: 1rem;
+  padding: 0.75rem 1.25rem;
+  background-color: #426b98;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.watchBtn:hover {
+  background-color: #2f4d6d;
+}
